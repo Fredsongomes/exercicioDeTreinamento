@@ -1,8 +1,8 @@
 # Exercícios de Lógica de Programação e POO em Java
 
-Exercícios de **Lógica de Programação** e **Programação Orientada a Objetos (POO)** em Java.
+Exercícios de **Lógica de Programação**, **Programação Orientada a Objetos (POO)** e **Expressões Lambda** em Java.
 
-Os exercícios estão organizados por tema, do básico (entrada e saída de dados) até herança e interfaces. Cada pasta tem um `README.md` com o que o programa faz.
+Os exercícios estão organizados por tema, do básico (entrada e saída de dados) até herança, interfaces e lambdas. Cada pasta tem um `README.md` com o que o programa faz.
 
 ## Tecnologias
 
@@ -14,7 +14,8 @@ Os exercícios estão organizados por tema, do básico (entrada e saída de dado
 ```
 src/main/java/com/
 ├── logica/   → 35 exercícios de Lógica de Programação (ex01 a ex35)
-└── poo/      → 18 exercícios de Programação Orientada a Objetos (ex01 a ex018)
+├── poo/      → 18 exercícios de Programação Orientada a Objetos (ex01 a ex018)
+└── lambda/   → 5 exercícios de Expressões Lambda (ex01 a ex05)
 ```
 
 ## Exercícios
@@ -110,6 +111,18 @@ src/main/java/com/
 | 11 | [Herança e Sobrescrita de Métodos: Ingresso Comum e VIP](src/main/java/com/poo/ex011_ingresso_heranca) |
 | 13 | [Herança e Extensão de Funcionalidades: Calculadora Científica](src/main/java/com/poo/ex013_calculadora_heranca) |
 | 18 | [Interfaces e Encapsulamento: Controle Remoto](src/main/java/com/poo/ex018_controle_remoto_encapsulamento) |
+
+### Parte 3 — Expressões Lambda
+
+#### Interfaces funcionais, lambdas e coleções
+
+| Nº | Exercício |
+|---|---|
+| 01 | [Interface Funcional e Expressão Lambda: Multiplicação de Dois Números](src/main/java/com/lambda/ex01_multiplicacao_interface_funcional) |
+| 02 | [Expressão Lambda com String: Conversão para Maiúsculas](src/main/java/com/lambda/ex02_string_maiuscula) |
+| 03 | [Expressão Lambda com Coleções (replaceAll): Lista Multiplicada por Três](src/main/java/com/lambda/ex03_lista_multiplicada_por_tres) |
+| 04 | [Expressão Lambda com Coleções (sort): Ordenação Alfabética](src/main/java/com/lambda/ex04_ordenacao_alfabetica) |
+| 05 | [Expressão Lambda e Exceções: Divisão com ArithmeticException](src/main/java/com/lambda/ex05_divisao_com_excecao) |
 
 ## Como executar
 
