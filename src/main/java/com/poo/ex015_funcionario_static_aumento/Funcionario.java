@@ -42,7 +42,6 @@ public class Funcionario {
         return salarioMensal * 12;
     }
 
-    // Variável de classe que contabiliza o número de funcionários criados até agora
     public static int getTotalFuncionarios() {
         return totalFuncionarios;
     }

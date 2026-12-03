@@ -36,7 +36,6 @@ public class ControleRemoto implements Controlador {
         this.tocando = tocando;
     }
 
-    // Metodos abstratos
     @Override
     public void ligar() {
         setLigado(true);

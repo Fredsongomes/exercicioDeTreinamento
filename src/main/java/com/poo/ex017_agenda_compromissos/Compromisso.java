@@ -1,7 +1,7 @@
 package com.poo.ex017_agenda_compromissos;
 
 public class Compromisso {
-    private String tipo; // reunião, pagamento, entrega de projeto, etc.
+    private String tipo;
     private String data;
     private String participante;
     private String telefone;

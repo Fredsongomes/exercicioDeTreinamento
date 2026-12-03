@@ -15,7 +15,6 @@ public class TrocaDeValores {
         System.out.print("Digite o valor de B: ");
         b = leitura.nextDouble();
 
-        // Troca usando variável auxiliar
         aux = a;
         a = b;
         b = aux;

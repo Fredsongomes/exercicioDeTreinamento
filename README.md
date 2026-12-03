@@ -1,8 +1,8 @@
 # Exercícios de Lógica de Programação e POO em Java
 
-Repositório com os exercícios que resolvi durante meus estudos de **Lógica de Programação** e **Programação Orientada a Objetos (POO)** em Java.
+Exercícios de **Lógica de Programação** e **Programação Orientada a Objetos (POO)** em Java.
 
-Os exercícios estão organizados por etapa de aprendizado, do básico (entrada e saída de dados) até conceitos de POO como herança e interfaces. Cada pasta tem um `README.md` próprio explicando o que o exercício faz, os conteúdos utilizados e como ele funciona.
+Os exercícios estão organizados por tema, do básico (entrada e saída de dados) até herança e interfaces. Cada pasta tem um `README.md` com o que o programa faz.
 
 ## Tecnologias
 
@@ -17,11 +17,11 @@ src/main/java/com/
 └── poo/      → 18 exercícios de Programação Orientada a Objetos (ex01 a ex018)
 ```
 
-## Evolução dos estudos
+## Exercícios
 
 ### Parte 1 — Lógica de Programação
 
-#### Etapa 1 · Fundamentos: entrada, saída, variáveis, operadores e constantes
+#### Fundamentos: entrada, saída, variáveis, operadores e constantes
 
 | Nº | Exercício |
 |---|---|
@@ -38,7 +38,7 @@ src/main/java/com/
 | 11 | [Cálculo Percentual: Preço de Venda de Produto](src/main/java/com/logica/ex11_preco_venda_produto) |
 | 12 | [Constantes e Cálculo Percentual: Custo do Carro ao Consumidor](src/main/java/com/logica/ex12_calculo_custo_carro) |
 
-#### Etapa 2 · Estruturas condicionais (`if`, `else if`, `else`) e operadores lógicos
+#### Estruturas condicionais (`if`, `else if`, `else`) e operadores lógicos
 
 | Nº | Exercício |
 |---|---|
@@ -54,7 +54,7 @@ src/main/java/com/
 | 34 | [Estrutura Condicional Encadeada com Intervalos: Categoria de Nadador](src/main/java/com/logica/ex34_categoria_nadador) |
 | 35 | [Estrutura Condicional Encadeada e Constantes: Conta de Luz](src/main/java/com/logica/ex35_conta_de_luz) |
 
-#### Etapa 3 · Estrutura de seleção (`switch-case`)
+#### Estrutura de seleção (`switch-case`)
 
 | Nº | Exercício |
 |---|---|
@@ -62,7 +62,7 @@ src/main/java/com/
 | 29 | [Estrutura de Seleção (switch-case): Mês do Ano](src/main/java/com/logica/ex29_mes_do_ano) |
 | 31 | [Estrutura de Seleção (switch) com char: Calculadora de Operadores](src/main/java/com/logica/ex31_calculadora_operadores) |
 
-#### Etapa 4 · Estruturas de repetição (`for`, `while`, `do-while`), contadores e acumuladores
+#### Estruturas de repetição (`for`, `while`, `do-while`), contadores e acumuladores
 
 | Nº | Exercício |
 |---|---|
@@ -78,7 +78,7 @@ src/main/java/com/
 
 ### Parte 2 — Programação Orientada a Objetos
 
-#### Etapa 5 · Classes, objetos, construtores e encapsulamento
+#### Classes, objetos, construtores e encapsulamento
 
 | Nº | Exercício |
 |---|---|
@@ -94,7 +94,7 @@ src/main/java/com/
 | 14 | [Encapsulamento com Validação nos Setters: Fatura](src/main/java/com/poo/ex014_fatura__getters_setters) |
 | 16 | [Estado Interno e Regras de Negócio: Carro, Combustível e Distância](src/main/java/com/poo/ex016_carro_combustivel_distancia) |
 
-#### Etapa 6 · Membros estáticos, composição, arrays e coleções
+#### Membros estáticos, composição, arrays e coleções
 
 | Nº | Exercício |
 |---|---|
@@ -103,7 +103,7 @@ src/main/java/com/
 | 15 | [Membros Estáticos (static): Contador de Funcionários](src/main/java/com/poo/ex015_funcionario_static_aumento) |
 | 17 | [Coleções (ArrayList) e Relacionamento entre Classes: Agenda de Compromissos](src/main/java/com/poo/ex017_agenda_compromissos) |
 
-#### Etapa 7 · Herança, sobrescrita e interfaces
+#### Herança, sobrescrita e interfaces
 
 | Nº | Exercício |
 |---|---|

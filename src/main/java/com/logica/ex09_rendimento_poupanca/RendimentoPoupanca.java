@@ -7,7 +7,7 @@ public class RendimentoPoupanca {
 
         Scanner leitura = new Scanner(System.in);
 
-        final double TAXA_JUROS = 0.0007; // 0,07% ao mês
+        final double TAXA_JUROS = 0.0007;
         double valorDepositado, rendimento, valorFinal;
 
         System.out.print("Digite o valor depositado: ");

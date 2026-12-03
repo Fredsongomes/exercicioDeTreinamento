@@ -3,7 +3,7 @@ package com.poo.ex03_bomba_combustivel;
 public class BombaCombustivel {
     private String tipoCombustivel;
     private double valorPorLitro;
-    private double quantidadeCombustivel; // estoque disponível na bomba (litros)
+    private double quantidadeCombustivel;
 
     public BombaCombustivel(String tipoCombustivel, double valorPorLitro, double quantidadeCombustivel) {
         this.tipoCombustivel = tipoCombustivel;

@@ -13,7 +13,7 @@ public class TesteVoo {
         boolean sucesso = voo.ocupa(1);
         System.out.println("Ocupou cadeira 1? " + sucesso);
 
-        sucesso = voo.ocupa(1); // já ocupada
+        sucesso = voo.ocupa(1);
         System.out.println("Tentou ocupar cadeira 1 novamente? " + sucesso);
 
         voo.ocupa(2);
